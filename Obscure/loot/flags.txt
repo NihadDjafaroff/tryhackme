@@ -1,0 +1,17 @@
+# Obscure — TryHackMe — all flags
+
+[1] Odoo container flag    : THM{1243b64a3a01a8732ccb96217f593520}
+    path: /var/lib/odoo/flag.txt  (container b8a9bbf1f380, 172.17.0.3)
+    via : FTP binary -> Odoo admin -> CVE-2017-10803 pickle RCE
+
+[2] Host user flag (zeeshan): THM{43b0b68ba2755dd6cac3b8bf5454db94}
+    path: /home/zeeshan/user.txt  (host 'hydra', 172.17.0.1)
+    via : pivot -> ret2win network service on 172.17.0.1:4444
+
+[3] Host root flag          : THM{8bbc6221d009576d37e28acdd9da7aba}
+    path: /root/root.txt  (host 'hydra')
+    via : sudo NOPASSWD /exploit_me -> ret2libc (puts leak + system("/bin/sh"))
+
+# Credentials recovered
+employee_id = 971234596
+password    = SecurePassword123!   (Odoo admin: admin@antisoft.thm)

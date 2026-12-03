@@ -1,0 +1,18 @@
+# --- TryHackMe writeups: whitelist approach ---------------------------------
+# Ignore everything at the top level by default...
+/*
+# ...then re-include only the professional, publishable pieces:
+!/.gitignore
+!/README.md
+!/Obscure
+
+# Within tracked rooms, drop transient capture dumps and secrets
+Obscure/loot/raw/
+Obscure/exploit/obscure_key
+Obscure/exploit/obscure_key.pub
+
+# Never commit these anywhere
+*.pcap
+id_rsa
+*.kdbx
+.env

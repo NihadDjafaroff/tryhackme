@@ -1,0 +1,4 @@
+# Recovered from FTP binary 'password' (pub/password)
+employee_id = 971234596
+password    = SecurePassword123!
+domain hint = antisoft.thm
